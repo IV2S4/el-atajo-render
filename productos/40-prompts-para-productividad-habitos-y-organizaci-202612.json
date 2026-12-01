@@ -1,0 +1,215 @@
+{
+  "titulo": "40 prompts para productividad, hábitos y organización",
+  "titulo_resaltado": "productividad, hábitos y organización",
+  "subtitulo": "Prompts prácticos para principiantes que quieren mejorar su enfoque, rutinas y orden digital",
+  "introduccion": "Este pack contiene 40 prompts listos para copiar y pegar, pensados para quienes nunca han usado IA. Cada prompt tiene campos entre corchetes [así] para que los completes con tus datos. Úsalos tal cual en tu chat de IA favorito y modifica los detalles según tu realidad. Evitan temas de salud y no prometen resultados financieros; se centran en productividad, hábitos, organización y tecnología aplicada al trabajo y negocios.",
+  "consejos": [
+    "Copia cada prompt completo y cambia solo lo que está entre corchetes.",
+    "Si la respuesta es corta pide: \"Más detalle\" o \"Ejemplo práctico\".",
+    "Usa prompts sucesivos para ajustar duración, prioridad o tono.",
+    "Guarda los prompts que mejor funcionen en una nota para repetirlos.",
+    "Sé específico: cuanto más contexto des en los corchetes, mejor será la sugerencia."
+  ],
+  "secciones": [
+    {
+      "nombre": "Rutinas diarias",
+      "emoji": "🌅",
+      "intro": "Prompts para diseñar rutinas matutinas, vespertinas y de transición que puedas implementar desde el primer día.",
+      "items": [
+        {
+          "titulo": "Rutina matutina personalizada",
+          "texto": "Crea una rutina matutina de [duración en minutos] para alguien que trabaja en [tipo de trabajo] y tiene estos compromisos: [lista de compromisos]; divide en acciones con tiempos y orden."
+        },
+        {
+          "titulo": "Bloque de trabajo ideal",
+          "texto": "Diseña un bloque de enfoque de [duración] para realizar [tipo de tarea], incluyendo pasos previos, señal de inicio y mini-descanso de [minutos]."
+        },
+        {
+          "titulo": "Plan de tarde productiva",
+          "texto": "Sugiere una rutina vespertina de cierre de trabajo de [duración] que incluya revisión de tareas, archivo rápido y preparación del siguiente día."
+        },
+        {
+          "titulo": "Microhábitos para comenzar",
+          "texto": "Propón 5 microhábitos de 2 minutos para desarrollar [hábito objetivo] y explica cómo apilarlos a un hábito ya existente [hábito actual]."
+        },
+        {
+          "titulo": "Checklist rápido matutino",
+          "texto": "Crea un checklist de 7 ítems para una mañana eficiente orientada a [meta del día] con casillas y tiempos estimados."
+        },
+        {
+          "titulo": "Recordatorios y señales",
+          "texto": "Genera 3 recordatorios y señales ambientales para activar el hábito de [hábito], con textos listos para configurar en alarmas o apps."
+        },
+        {
+          "titulo": "Rutina nocturna de cierre",
+          "texto": "Crea una rutina nocturna de 20-30 minutos para cerrar el día laboral, dejando tareas claras y material listo para el siguiente día."
+        },
+        {
+          "titulo": "Rutina para cambios de horario",
+          "texto": "Escribe una rutina compacta de 10-15 minutos para mantener hábitos cuando viajas o cambias de horario, con acciones concretas y prioridades."
+        }
+      ]
+    },
+    {
+      "nombre": "Gestión del tiempo",
+      "emoji": "⏳",
+      "intro": "Prompts para priorizar tareas, organizar semanas y detectar fugas de tiempo en tu calendario y flujo de trabajo.",
+      "items": [
+        {
+          "titulo": "Priorizar con Eisenhower",
+          "texto": "Clasifica esta lista de tareas por cuadrantes de Eisenhower: [lista de tareas], proporcionando una acción inmediata y tiempo estimado para cada ítem."
+        },
+        {
+          "titulo": "Agenda semanal optimizada",
+          "texto": "Crea una agenda semanal para una semana típica con [horas de trabajo diarias], [días libres] y enfoque en [proyecto principal], asignando bloques y descansos."
+        },
+        {
+          "titulo": "Bloques temáticos mensuales",
+          "texto": "Organiza el calendario del mes en bloques temáticos para [áreas de trabajo], indicando frecuencia y duración recomendada para cada bloque."
+        },
+        {
+          "titulo": "Reducir tiempo en reuniones",
+          "texto": "Analiza estas reuniones: [lista con objetivo y duración] y propone reducción, consolidación o formatos alternativos para ahorrar tiempo."
+        },
+        {
+          "titulo": "Stand-up diario corto",
+          "texto": "Escribe una plantilla de stand-up diario de 5 minutos para un equipo que trabaja en [tipo de proyecto], con preguntas y límites de tiempo."
+        },
+        {
+          "titulo": "Convierte to-do en calendario",
+          "texto": "Convierte esta lista de tareas [lista] en una programación horaria para mañana, indicando orden, tiempos mínimos y descansos."
+        },
+        {
+          "titulo": "Detectar ladrones de tiempo",
+          "texto": "Revisa mi calendario de la semana: [resumen de actividades] y enumera 5 acciones concretas para recuperar tiempo perdido."
+        },
+        {
+          "titulo": "Plan para días mixtos",
+          "texto": "Diseña un plan para días con reuniones y trabajo profundo alternados, con reglas para mover tareas y reservar bloques de foco."
+        }
+      ]
+    },
+    {
+      "nombre": "Hábitos y seguimiento",
+      "emoji": "📈",
+      "intro": "Prompts para crear trackers, revisiones y sistemas de recompensa que te ayuden a formar y mantener hábitos útiles.",
+      "items": [
+        {
+          "titulo": "Tracker mensual simple",
+          "texto": "Crea una plantilla de tracker mensual para estos hábitos: [lista de hábitos] con indicadores diarios, metas semanales y fórmula de puntuación simple."
+        },
+        {
+          "titulo": "Guía de revisión semanal",
+          "texto": "Genera una guía de revisión semanal de 10 preguntas para evaluar progreso en [objetivo] y definir 3 acciones concretas para la semana siguiente."
+        },
+        {
+          "titulo": "Plan de reinicio 14 días",
+          "texto": "Proporciona un plan de 14 días para recuperar un hábito perdido [hábito], con pasos día a día y alternativas si falla algún día."
+        },
+        {
+          "titulo": "Sistema de recompensas",
+          "texto": "Diseña un sistema de recompensas no monetarias para mantener el hábito de [hábito], con niveles, criterios y ejemplos concretos."
+        },
+        {
+          "titulo": "Objetivos a hábitos",
+          "texto": "Transforma este objetivo [objetivo] en 3 hábitos diarios y 3 hábitos semanales realizables, con justificación breve de cada uno."
+        },
+        {
+          "titulo": "Señales y desencadenantes",
+          "texto": "Lista 6 señales ambientales que activarán el hábito de [hábito] y explica cómo implementarlas en casa u oficina."
+        },
+        {
+          "titulo": "Métricas fáciles",
+          "texto": "Sugiere 5 métricas sencillas para medir progreso en [hábito o proyecto], con métodos de registro manual y automático."
+        },
+        {
+          "titulo": "Plan de mantenimiento trimestral",
+          "texto": "Crea un plan trimestral para mantener hábitos a largo plazo que incluya checkpoints, ajustes y una rutina de revisión cada [número] semanas."
+        }
+      ]
+    },
+    {
+      "nombre": "Organización digital",
+      "emoji": "💾",
+      "intro": "Prompts para ordenar tu espacio digital: correo, carpetas, notas y automatizaciones que reducen fricción y pérdida de tiempo.",
+      "items": [
+        {
+          "titulo": "Estructura de carpetas en la nube",
+          "texto": "Propón una estructura de carpetas para archivos de [tipo de proyecto o negocio] en la nube, con nombres, subcarpetas y reglas de archivo."
+        },
+        {
+          "titulo": "Proceso Inbox Zero",
+          "texto": "Genera un proceso paso a paso para limpiar el correo en 30 minutos por día usando filtros, plantillas y reglas específicas para [tu correo]."
+        },
+        {
+          "titulo": "Plantilla para notas de reunión",
+          "texto": "Crea una plantilla para tomar notas en reuniones de [tipo] que incluya resumen, decisiones, tareas con responsables y plazos."
+        },
+        {
+          "titulo": "Automatizaciones sin código",
+          "texto": "Sugiere 5 automatizaciones simples para tareas repetitivas en [herramienta: ej. Gmail, Google Sheets, Notion] y el texto que usarías para configurarlas."
+        },
+        {
+          "titulo": "Consolidar información dispersa",
+          "texto": "Dame un plan de 5 pasos para consolidar documentos, enlaces y notas sobre [tema] en un único repositorio accesible."
+        },
+        {
+          "titulo": "Sistema de etiquetas",
+          "texto": "Diseña un sistema de etiquetas para organizar notas y correos sobre [tema], indicando etiquetas principales y ejemplos de uso."
+        },
+        {
+          "titulo": "Resumen accionable de documento",
+          "texto": "Resume este documento de [número] páginas enfocándote en 5 conclusiones accionables y 3 tareas que surjan. Documento: [enlace o texto]."
+        },
+        {
+          "titulo": "Checklist de limpieza digital",
+          "texto": "Crea una checklist trimestral de limpieza digital para archivos, apps y cuentas, con tiempo estimado por tarea y prioridades."
+        }
+      ]
+    },
+    {
+      "nombre": "Productividad en trabajo y negocio",
+      "emoji": "🚀",
+      "intro": "Prompts orientados a freelancers, equipos y dueños de negocio para mejorar procesos, delegación y lanzamientos pequeños.",
+      "items": [
+        {
+          "titulo": "Jornada para freelancers",
+          "texto": "Diseña una jornada típica para un freelancer que trabaja [horas] diarias y maneja [número] clientes, incluyendo bloques de trabajo, administración y prospección."
+        },
+        {
+          "titulo": "Escalar una tarea repetitiva",
+          "texto": "Describe pasos para convertir esta tarea repetitiva en un proceso escalable y delegable: [tarea], indicando documentación clave y criterios de delegación."
+        },
+        {
+          "titulo": "Checklist de lanzamiento",
+          "texto": "Crea un checklist de lanzamiento para un producto o servicio pequeño con 12 ítems organizados por antes, durante y después."
+        },
+        {
+          "titulo": "Brief para colaboradores",
+          "texto": "Genera un brief de 1 página para un colaborador que debe completar [tarea], incluyendo objetivo, entregables, criterios de calidad y fecha límite."
+        },
+        {
+          "titulo": "Optimizar flujo de trabajo",
+          "texto": "Analiza este flujo de trabajo: [pasos actuales] y propone 6 mejoras concretas para reducir fricción y tiempos de espera."
+        },
+        {
+          "titulo": "Plantilla de delegación",
+          "texto": "Escribe una plantilla para delegar tareas regulares a un asistente con pasos, recursos y un checklist de control de calidad."
+        },
+        {
+          "titulo": "Reunión efectiva 30 minutos",
+          "texto": "Diseña una agenda de reunión de 30 minutos para decidir [tema] con roles asignados, tiempos por punto y decisiones esperadas."
+        },
+        {
+          "titulo": "Prueba A/B de bajo costo",
+          "texto": "Propón un experimento A/B de bajo costo para mejorar [elemento: ej. título, proceso], define hipótesis, métricas y duración de la prueba."
+        }
+      ]
+    }
+  ],
+  "cierre": "Empieza hoy: copia estos prompts, personalízalos y prueba en tu chat de IA. Guarda los que funcionen para repetirlos.",
+  "precio": "9",
+  "resumen": "Pack de 40 prompts prácticos para mejorar rutinas, priorizar tareas, seguir hábitos y organizar tu espacio digital, pensado para principiantes en IA.",
+  "descripcion_venta": "Pack práctico con 40 prompts listos para copiar y pegar, orientado a quienes se inician en el uso de IA para mejorar productividad, hábitos y organización. Incluye:\n• 5 secciones: rutinas diarias, gestión del tiempo, hábitos y seguimiento, organización digital y productividad en trabajo/negocio.\n• 40 prompts concretos con campos entre corchetes [así] para personalizar rápidamente.\n• Plantillas para checklists, trackers, agendas y briefs reutilizables.\n• Sugerencias para automatizaciones sin código y limpieza digital.\nDiseñado para obtener respuestas accionables desde el primer uso y adaptable a tu contexto profesional o personal. No requiere experiencia previa con IA; solo copia, personaliza y pega en tu chat preferido. Ideal para freelancers, trabajadores remotos, emprendedores y cualquier persona que quiera organizar mejor su tiempo y tareas.",
+  "edicion": "Diciembre 2026"
+}
