@@ -1,0 +1,213 @@
+{
+  "titulo": "40 prompts para IA en tu rutina diaria",
+  "titulo_resaltado": "IA en tu rutina diaria",
+  "subtitulo": "El pack definitivo de comandos listos para copiar, pegar y simplificar tus tareas cotidianas con inteligencia artificial.",
+  "introduccion": "Bienvenido a este nuevo pack de 'El Atajo'. Sabemos que la inteligencia artificial no es solo para grandes empresas, sino una herramienta potente para resolver los pequeños y grandes detalles de tu día a día. Hemos diseñado estos 40 prompts para que obtengas resultados precisos al instante, sin rodeos ni complicaciones técnicas.",
+  "consejos": [
+    "Personaliza cada corchete con información real y detallada para que la respuesta de la IA sea exactamente lo que buscas.",
+    "Si el resultado inicial es muy extenso, pídele a la IA que lo resuma o lo adapte a formato de lista.",
+    "Guarda tus prompts favoritos en un bloc de notas rápido para usarlos de manera automática en cualquier momento."
+  ],
+  "secciones": [
+    {
+      "nombre": "Gestión del hogar y compras",
+      "emoji": "🏠",
+      "intro": "Optimiza la organización de tu casa, el menú semanal y las compras del supermercado de forma inteligente.",
+      "items": [
+        {
+          "titulo": "Menú semanal económico",
+          "texto": "Actúa como un chef experto y diseña un menú semanal para [número] personas utilizando estos ingredientes que ya tengo en casa: [lista de ingredientes]. Rellena los huecos con productos básicos y económicos."
+        },
+        {
+          "titulo": "Lista de compras por pasillos",
+          "texto": "Organiza la siguiente lista de la compra [escribe tu lista aquí] agrupándola por pasillos lógicos de supermercado para optimizar mi recorrido y tardar menos tiempo."
+        },
+        {
+          "titulo": "Plan de limpieza exprés",
+          "texto": "Crea una rutina de limpieza de la casa de [número] minutos al día, dividiendo las tareas de manera uniforme de lunes a viernes para que [nombre de otra persona] y yo podamos repartirlas."
+        },
+        {
+          "titulo": "Comparativa de electrodomésticos",
+          "texto": "Ayúdame a comparar estos dos modelos de electrodomésticos: [modelo 1] y [modelo 2]. Haz una tabla con sus pros, contras, consumo energético estimado y durabilidad según opiniones reales."
+        },
+        {
+          "titulo": "Presupuesto de reparaciones",
+          "texto": "Tengo el siguiente problema en casa: [describe el problema]. Dame una lista paso a paso de posibles causas, el nivel de dificultad para solucionarlo yo mismo y cuándo es estrictamente necesario llamar a un profesional."
+        },
+        {
+          "titulo": "Inventario de despensa",
+          "texto": "Ayúdame a clasificar los siguientes alimentos que están próximos a caducar [lista de alimentos] en tres categorías: congelables, consumibles en 48 horas, o combinables en una sola receta."
+        },
+        {
+          "titulo": "Organización de mudanza",
+          "texto": "Genera una lista de control detallada para organizar una mudanza a una nueva casa en las próximas [número] semanas, ordenando las tareas por prioridad cronológica."
+        },
+        {
+          "titulo": "Guía de mantenimiento del hogar",
+          "texto": "Diseña un calendario trimestral de mantenimiento preventivo para una vivienda, incluyendo revisiones básicas de filtros, tuberías y detectores."
+        }
+      ]
+    },
+    {
+      "nombre": "Viajes y logística personal",
+      "emoji": "✈️",
+      "intro": "Planifica escapadas, rutas urbanas y traslados sin estrés aprovechando al máximo cada desplazamiento.",
+      "items": [
+        {
+          "titulo": "Itinerario de viaje optimizado",
+          "texto": "Diseña un itinerario realista de [número] días para visitar [ciudad o destino], evitando aglomeraciones turísticas por la mañana y priorizando lugares accesibles a pie o en transporte público."
+        },
+        {
+          "titulo": "Equipaje inteligente",
+          "texto": "Haz una lista minimalista de equipaje para un viaje de [número] días a [destino] con previsión de clima [tipo de clima], limitándome estrictamente a una maleta de mano."
+        },
+        {
+          "titulo": "Ruta de transporte local",
+          "texto": "Explícame de forma sencilla cómo moverme desde [punto de origen] hasta [punto de destino] en [ciudad] usando transporte público, indicando transbordos y tipo de billete más económico."
+        },
+        {
+          "titulo": "Traductor de emergencias locales",
+          "texto": "Traduce y transcribe fonéticamente las 10 frases de emergencia y utilidad práctica más importantes para un turista que viaja a [país] y habla [tu idioma]."
+        },
+        {
+          "titulo": "Selección de alojamientos",
+          "texto": "Analiza estos dos hoteles para mi estancia en [ciudad]: [nombre hotel 1] y [nombre hotel 2]. Basándote en la ubicación para hacer turismo y la tranquilidad, ¿cuál recomiendas y por qué?"
+        },
+        {
+          "titulo": "Guía rápida de etiqueta cultural",
+          "texto": "Haz un resumen rápido de 5 normas de etiqueta cultural, propinas y costumbres locales que debo conocer antes de viajar a [país] para evitar malentendidos."
+        },
+        {
+          "titulo": "Planificador de paradas en ruta",
+          "texto": "Voy a hacer un viaje en coche de [ciudad origen] a [ciudad destino] que dura [número] horas. Sugiere 3 paradas interesantes en ruta para estirar las piernas, comer algo rápido o ver un punto curioso."
+        },
+        {
+          "titulo": "Control de gastos de viaje",
+          "texto": "Crea una plantilla estructurada en formato de texto para llevar el control diario de mis gastos de viaje divididos en transporte, comida, alojamiento y otros."
+        }
+      ]
+    },
+    {
+      "nombre": "Comunicación y redacción diaria",
+      "emoji": "✍️",
+      "intro": "Redacta correos, mensajes difíciles y peticiones cotidianas con el tono adecuado en segundos.",
+      "items": [
+        {
+          "titulo": "Correo de seguimiento profesional",
+          "texto": "Redacta un correo electrónico de seguimiento formal pero amable para [nombre de la persona o empresa] preguntando por el estado de [asunto o propuesta enviada hace X días]."
+        },
+        {
+          "titulo": "Mensaje de cancelación educada",
+          "texto": "Escribe un mensaje corto y educado para cancelar una cita o reunión con [nombre/empresa] debido a un imprevisto de última hora, proponiendo una alternativa para la próxima semana."
+        },
+        {
+          "titulo": "Reclamación a servicio de atención",
+          "texto": "Redacta una reclamación formal y firme pero sin perder la educación dirigida a [empresa de servicios] por el siguiente motivo: [explica el problema brevemente], solicitando una solución en un plazo razonable."
+        },
+        {
+          "titulo": "Felicitación y agradecimiento formal",
+          "texto": "Escribe una nota breve de agradecimiento para [nombre] por su excelente ayuda con [proyecto o favor específico], destacando su profesionalidad de forma sincera."
+        },
+        {
+          "titulo": "Respuesta a comentarios difíciles",
+          "texto": "Ayúdame a redactar una respuesta diplomática, constructiva y calmada a este comentario o crítica recibida: '[pega el comentario aquí]'."
+        },
+        {
+          "titulo": "Solicitud de información de servicios",
+          "texto": "Redacta un mensaje directo para pedir presupuesto e información detallada sobre [servicio o producto] a un proveedor, preguntando específicamente por plazos, tarifas y requisitos."
+        },
+        {
+          "titulo": "Mensaje de coordinación rápida",
+          "texto": "Escribe un mensaje de WhatsApp claro y conciso para mi grupo de [trabajo/amigos] proponiendo tres opciones de fecha y hora para reunirnos y tomar una decisión sobre [tema]."
+        },
+        {
+          "titulo": "Carta de presentación breve",
+          "texto": "Resume mi experiencia en tres frases clave y redacta un mensaje corto para presentarme a [contacto o red de contactos] expresando mi interés en colaborar en el sector de [tu sector]."
+        }
+      ]
+    },
+    {
+      "nombre": "Aprendizaje y cultura exprés",
+      "emoji": "🧠",
+      "intro": "Simplifica conceptos complejos, resume libros y acelera tu adquisición de nuevos conocimientos.",
+      "items": [
+        {
+          "titulo": "Explicación nivel principiante",
+          "texto": "Explícame el concepto de [concepto complejo, ej: blockchain, inflación, machine learning] como si tuviera 10 años, utilizando una metáfora sencilla de la vida cotidiana."
+        },
+        {
+          "titulo": "Resumen de libro en píldoras",
+          "texto": "Dame las 5 ideas principales y aplicables del libro '[título del libro]' de [autor], resumiendo cada punto en un párrafo directo y fácil de recordar."
+        },
+        {
+          "titulo": "Guía de inicio para un hobby",
+          "texto": "Quiero empezar a aprender [nombre del hobby, ej: fotografía, tocar la guitarra, cocina japonesa]. Dame una guía paso a paso para la primera semana con los materiales mínimos imprescindibles."
+        },
+        {
+          "titulo": "Preguntas de práctica interactiva",
+          "texto": "Actúa como mi profesor particular de [materia o tema]. Hazme una pregunta de opción múltiple sobre el tema para comprobar si lo he entendido, espera mi respuesta y luego corrígeme."
+        },
+        {
+          "titulo": "Glosario rápido de términos",
+          "texto": "Crea un glosario con los 5 términos técnicos más importantes que debo conocer para entender el sector de [sector o industria], con definiciones de una sola línea."
+        },
+        {
+          "titulo": "Comparativa histórica o conceptual",
+          "texto": "Explica en formato de viñetas cuáles son las diferencias principales entre [concepto A] y [concepto B], destacando en qué se parecen y en qué se contraponen."
+        },
+        {
+          "titulo": "Estrategia para recordar datos",
+          "texto": "Dame una regla mnemotécnica o un truco de memoria sencillo para recordar esta lista de datos o información: [pega tu lista aquí]."
+        },
+        {
+          "titulo": "Curador de podcasts y documentales",
+          "texto": "Recomiéndame 3 documentales o episodios de podcasts famosos y accesibles sobre [tema de interés] que expliquen el asunto desde un punto de vista ameno."
+        }
+      ]
+    },
+    {
+      "nombre": "Tecnología y herramientas digitales",
+      "emoji": "💻",
+      "intro": "Resuelve pequeños bloqueos informáticos, automatiza procesos simples y saca partido a tus dispositivos.",
+      "items": [
+        {
+          "titulo": "Solución de errores informáticos",
+          "texto": "Tengo el siguiente error en mi ordenador o móvil: [describe el mensaje de error o fallo]. Dame los pasos ordenados del más fácil al más avanzado para intentar solucionarlo."
+        },
+        {
+          "titulo": "Fórmula de hoja de cálculo",
+          "texto": "Necesito una fórmula para [Excel o Google Sheets] que haga lo siguiente: [explica qué quieres calcular con datos de ejemplo]. Explícame brevemente cómo aplicarla."
+        },
+        {
+          "titulo": "Atajos de teclado clave",
+          "texto": "Dame una lista con los 10 atajos de teclado más útiles para trabajar más rápido en [programa o sistema operativo, ej: Windows, Mac, Excel, Notion]."
+        },
+        {
+          "titulo": "Recomendación de software específico",
+          "texto": "Busco una aplicación o herramienta digital que sirva para [indica la función, ej: firmar PDFs, editar vídeos cortos, gestionar contraseñas]. Recomiéndame dos opciones gratuitas y seguras."
+        },
+        {
+          "titulo": "Limpieza de archivos digitales",
+          "texto": "Dame un método rápido de 4 pasos para organizar el escritorio de mi ordenador y liberar espacio de almacenamiento interno sin borrar archivos importantes por error."
+        },
+        {
+          "titulo": "Guía de seguridad en cuentas",
+          "texto": "Explícame en un lenguaje sencillo cómo activar la verificación en dos pasos (2FA) y qué buenas prácticas debo seguir para mantener seguras mis cuentas digitales principales."
+        },
+        {
+          "titulo": "Petición de código sencillo",
+          "texto": "Escribe un script corto en [lenguaje, ej: Python o JavaScript] que sirva para [explica la tarea automatizable sencilla, ej: renombrar 50 archivos en lote]."
+        },
+        {
+          "titulo": "Estructura de contraseñas seguras",
+          "texto": "Enséñame un método infalible para crear y recordar contraseñas robustas y únicas para diferentes servicios sin necesidad de anotarlas en papel."
+        }
+      ]
+    }
+  ],
+  "cierre": "La inteligencia artificial no busca reemplazar tu criterio, sino potenciar tu tiempo libre y tu capacidad de resolución. Empieza probando uno o dos prompts al día en tus tareas habituales y descubre cómo cambia tu ritmo de trabajo y organización personal con El Atajo.",
+  "precio": "9",
+  "resumen": "Pack de 40 prompts prácticos de IA enfocados en optimizar la rutina diaria, gestión del hogar, viajes, redacción, aprendizaje y tecnología sin complicaciones.",
+  "descripcion_venta": "Llevar el día a día de forma ordenada y eficiente ya no requiere horas de esfuerzo manual. Con este nuevo pack de 'El Atajo', diseñado específicamente para integrar la inteligencia artificial en tus tareas cotidianas, podrás resolver pendientes en segundos.\n\n• 40 prompts completos listos para copiar y pegar en cualquier herramienta de IA.\n• Secciones prácticas centradas en el hogar, viajes, redacción, aprendizaje y tecnología.\n• Comandos optimizados para obtener respuestas directas, sin rodeos ni explicaciones innecesarias.\n• Diseñado con un enfoque moderno, claro y adaptado al español neutro.\n\nDeja que la tecnología trabaje a tu favor y recupera tiempo libre para lo que realmente importa.",
+  "edicion": "Enero 2027"
+}
